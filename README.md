@@ -4,10 +4,10 @@ Agent skills for video editors and motion designers. They work with Claude Code 
 
 ## In this repo
 
-**[product-video](skills/product-video/SKILL.md)** directs a launch film, product video or UI animation so it looks deliberate instead of generic. It covers brand limits, design before motion, easing, transitions, music tempo and sound, and a working loop from reference to final notes. It includes a [worked example](skills/product-video/references/worked-example-cache.md): the launch film for [Cache](https://github.com/sagarmohansingh02-cloud/cache).
+**[product-video](skills/product-video/SKILL.md)** directs a launch film, product video or UI animation so it looks deliberate instead of generic. It covers brand limits, design before motion, easing, transitions, music tempo and sound, and a working loop from reference to final notes. It includes a [worked example](skills/product-video/references/worked-example-cache.md): the launch film for [Cache](https://github.com/Sagarmohann/cache).
 
 ```bash
-npx skills add sagarmohansingh02-cloud/claude-skills --skill product-video
+npx skills add Sagarmohann/claude-skills --skill product-video
 ```
 
 It decides what the film should be. To build it, pair it with a tool such as [HyperFrames](https://github.com/heygen-com/hyperframes).
@@ -16,17 +16,17 @@ It decides what the film should be. To build it, pair it with a tool such as [Hy
 
 | Skill | What it does |
 |---|---|
-| [agent-ears](https://github.com/sagarmohansingh02-cloud/agent-ears) | Lets an agent measure sound: hits, tempo, loudness and silence |
-| [video-to-after-effects](https://github.com/sagarmohansingh02-cloud/video-to-after-effects) | Measures how a video moves and rebuilds it as an After Effects comp |
-| [hyperframes-to-ae](https://github.com/sagarmohansingh02-cloud/hyperframes-to-ae) | Turns a HyperFrames film into editable After Effects layers |
-| [cuesheet-to-premiere](https://github.com/sagarmohansingh02-cloud/cuesheet-to-premiere) | Turns a sound cue list into a mix and a Premiere Pro timeline |
-| [after-effects-scripting](https://github.com/sagarmohansingh02-cloud/after-effects-scripting) | After Effects scripting traps and their fixes, plus a macOS script runner |
-| [edit-engine](https://github.com/sagarmohansingh02-cloud/edit-engine) | Learns an editing style from reference videos and plans new edits in it |
+| [agent-ears](https://github.com/Sagarmohann/agent-ears) | Lets an agent measure sound: hits, tempo, loudness and silence |
+| [video-to-after-effects](https://github.com/Sagarmohann/video-to-after-effects) | Measures how a video moves and rebuilds it as an After Effects comp |
+| [hyperframes-to-ae](https://github.com/Sagarmohann/hyperframes-to-ae) | Turns a HyperFrames film into editable After Effects layers |
+| [cuesheet-to-premiere](https://github.com/Sagarmohann/cuesheet-to-premiere) | Turns a sound cue list into a mix and a Premiere Pro timeline |
+| [after-effects-scripting](https://github.com/Sagarmohann/after-effects-scripting) | After Effects scripting traps and their fixes, plus a macOS script runner |
+| [edit-engine](https://github.com/Sagarmohann/edit-engine) | Learns an editing style from reference videos and plans new edits in it |
 
 Install any of them the same way:
 
 ```bash
-npx skills add sagarmohansingh02-cloud/agent-ears
+npx skills add Sagarmohann/agent-ears
 ```
 
 ## Which one do I need?

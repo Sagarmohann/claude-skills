@@ -1,31 +1,45 @@
 # claude-skills
 
-Agent skills for video and motion design work, built and used in production. Each skill is a folder with a `SKILL.md` that Claude Code (and other agents that support the skills format) loads when the task matches.
+Agent skills for video editors and motion designers. They work with Claude Code and other agents that support [Agent Skills](https://agentskills.io).
 
-## Skills
+## In this repo
 
-| Skill | What it does |
-|---|---|
-| [product-video](skills/product-video/SKILL.md) | Directs a product video, launch film or UI motion graphic so it looks premium instead of like generic AI motion graphics. It covers brand constraints, design before motion, eased motion, flowing transitions, BPM-first music and subtractive sound, plus a direction loop: reference → context → 3 storyboards → stills → render → director notes. Pairs with [HyperFrames](https://github.com/heygen-com/hyperframes) for the build. |
-
-## Install
-
-With the [skills CLI](https://skills.sh):
+**[product-video](skills/product-video/SKILL.md)** directs a launch film, product video or UI animation so it looks deliberate instead of generic. It covers brand limits, design before motion, easing, transitions, music tempo and sound, and a working loop from reference to final notes. It includes a [worked example](skills/product-video/references/worked-example-cache.md): the launch film for [Cache](https://github.com/sagarmohansingh02-cloud/cache).
 
 ```bash
 npx skills add sagarmohansingh02-cloud/claude-skills --skill product-video
 ```
 
-Or copy a skill folder by hand:
+It decides what the film should be. To build it, pair it with a tool such as [HyperFrames](https://github.com/heygen-com/hyperframes).
+
+## In their own repos
+
+| Skill | What it does |
+|---|---|
+| [agent-ears](https://github.com/sagarmohansingh02-cloud/agent-ears) | Lets an agent measure sound: hits, tempo, loudness and silence |
+| [video-to-after-effects](https://github.com/sagarmohansingh02-cloud/video-to-after-effects) | Measures how a video moves and rebuilds it as an After Effects comp |
+| [hyperframes-to-ae](https://github.com/sagarmohansingh02-cloud/hyperframes-to-ae) | Turns a HyperFrames film into editable After Effects layers |
+| [cuesheet-to-premiere](https://github.com/sagarmohansingh02-cloud/cuesheet-to-premiere) | Turns a sound cue list into a mix and a Premiere Pro timeline |
+| [after-effects-scripting](https://github.com/sagarmohansingh02-cloud/after-effects-scripting) | After Effects scripting traps and their fixes, plus a macOS script runner |
+| [edit-engine](https://github.com/sagarmohansingh02-cloud/edit-engine) | Learns an editing style from reference videos and plans new edits in it |
+
+Install any of them the same way:
 
 ```bash
-git clone https://github.com/sagarmohansingh02-cloud/claude-skills
-cp -R claude-skills/skills/product-video ~/.claude/skills/
+npx skills add sagarmohansingh02-cloud/agent-ears
 ```
+
+## Which one do I need?
+
+- **Planning a product film:** `product-video`
+- **Learning how a reference was made:** `video-to-after-effects` for one move, `edit-engine` for a whole style
+- **Cutting to music or checking sound:** `agent-ears`
+- **Adding sound effects to an edit:** `cuesheet-to-premiere`
+- **Working in After Effects:** `hyperframes-to-ae` and `after-effects-scripting`
 
 ## Credits
 
-`product-video` synthesizes ideas from leo ([@leomeethewoo](https://x.com/leomeethewoo)) and Rexan Wong ([@rexan_wong](https://x.com/rexan_wong)), paraphrased and credited in its [sources](skills/product-video/references/sources.md), together with lessons from building the [Cache](https://github.com/sagarmohansingh02-cloud/cache) launch film.
+`product-video` builds on ideas from leo ([@leomeethewoo](https://x.com/leomeethewoo)) and Rexan Wong ([@rexan_wong](https://x.com/rexan_wong)), paraphrased and credited in its [sources](skills/product-video/references/sources.md).
 
 ## License
 
